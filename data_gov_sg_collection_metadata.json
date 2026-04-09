@@ -1,0 +1,5 @@
+{
+  "warning": "Unable to fetch collection metadata during this run.",
+  "url": "https://api-production.data.gov.sg/v2/public/api/collections/189/metadata",
+  "error": "HTTP Error 403: Forbidden"
+}
